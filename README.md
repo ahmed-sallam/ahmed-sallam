@@ -1,60 +1,61 @@
-# Ahmed Sallam Awwad
+<h1 align="center">Ahmed Sallam Awwad</h1>
+<h3 align="center">Senior Full-Stack Developer</h3>
+<p align="center">Java & Spring Boot · Next.js · PostgreSQL</p>
+<p align="center"><strong>Business systems, from requirements to production.</strong></p>
+<p align="center">
+  Taif, Saudi Arabia · Building software since 2019<br>
+  <a href="https://www.linkedin.com/in/ahmed-sallam-nassar-awwad/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:devahmedsallam@gmail.com">Email</a>
+</p>
 
-### Senior Full-Stack Developer · Java / Spring Boot · Next.js · PostgreSQL
+---
 
-Based in **Taif, Saudi Arabia** · Building business applications since **2019**
+I build and operate business applications, taking responsibility for requirements, architecture, backend and frontend development, deployment, and operations. My accounting background helps me translate finance and payroll rules into practical software.
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-sallam-nassar-awwad/) · [Email](mailto:devahmedsallam@gmail.com)
+## Selected work
 
-I build business systems from requirements through production. My work spans backend APIs, frontend applications, data modeling, deployment, and day-to-day operations.
+### Maali Creative School · School ERP
 
-Currently, I am the **sole engineer behind a school ERP at Maali Creative School**, serving **4 branches**, approximately **1,000 students**, and **20 daily staff users**. My accounting background helps me translate finance, payroll, and fee-collection rules into software that supports real business processes.
+**Sole engineer · November 2024 – Present**
 
-## What I am building
+Replaced disconnected departmental systems and spreadsheets with a unified ERP, designed, built, and operated across multiple school branches.
 
-### School ERP · Maali Creative School
-**November 2024 – Present**
+| Branches | Students served | Daily staff users | Production modules |
+| :---: | :---: | :---: | :---: |
+| **4** | **~1,000** | **20** | **7** |
 
-Designed, built, and operate a unified ERP that replaced disconnected departmental systems, spreadsheets, and external services.
+- **Connected payroll to accounting:** Integrated fingerprint devices, salary and deduction rules, scheduled processing, and financial postings.
+- **Resolved peak-hour overload:** Moved attendance-log processing to RabbitMQ, separating data capture from background processing.
+- **Owned production delivery:** Containerized services with Docker, enabled versioned rollback and resource limits, and moved frontend builds off the production server.
 
-**7 production modules:** Finance · Fee Collection · HR & Payroll · Legal Affairs · Admissions & Registration · Academic Affairs · CMS
+**Module coverage:** Finance · Fee Collection · HR & Payroll · Legal Affairs · Admissions & Registration · Academic Affairs · CMS
 
-Selected engineering work:
+**Access control:** Permissions at group, branch, and teacher level.  
+**Next phase:** Student and parent portals.
 
-- **Payroll and finance integration:** Built fingerprint-device integration, scheduled jobs, salary and deduction rules, and payroll postings into Finance.
-- **Asynchronous attendance processing:** Moved attendance-log processing to RabbitMQ, separating capture from processing and eliminating peak-hour server overload.
-- **Multi-branch access control:** Implemented role-based permissions at group, branch, and teacher level.
-- **Rate-limiter correction:** Fixed a limiter that treated all users as one client by using each user's real IP instead of the frontend container's IP.
-- **Production operations:** Containerized services with Docker, added versioned rollback and per-service resource limits, moved frontend builds off the production server, and administer Linux, Nginx, and SSL.
+## Core technologies
 
-**Next phase:** Preparing student and parent portals.
-
-## Technical toolkit
-
-| Area | Technologies and experience |
+| Area | Stack |
 | --- | --- |
-| Backend | Java, Spring Boot, REST APIs; Python / Flask |
-| Frontend | TypeScript, Next.js, React, Angular, Ionic |
-| Data | PostgreSQL, MySQL |
-| Messaging & caching | RabbitMQ, Redis |
-| Infrastructure | Docker, Linux administration, Nginx, SSL automation, server hardening |
-| ERP | Finance, fee collection, HR & payroll, admissions, academic affairs, Odoo customization |
-| AI-assisted development | Claude Code and other coding agents; reusable workflows for PRDs, architecture, planning, and implementation |
+| **Backend** | Java · Spring Boot · REST APIs |
+| **Frontend** | TypeScript · Next.js · React · Angular |
+| **Data & messaging** | PostgreSQL · Redis · RabbitMQ |
+| **Infrastructure** | Docker · Linux · Nginx · SSL automation |
 
-## Earlier work
+I also use **Claude Code and other coding agents** in reusable workflows for requirements, architecture, planning, and implementation.
 
-- **Freelance Java Developer · 2023 – November 2024:** Built a services-marketplace backend for Hiwaia Tech with Spring Boot and Redis caching, developed and maintained REST APIs, and built a mini ERP with Spring Boot, Angular, and PostgreSQL.
-- **Full-Stack Developer, Al-Safy Group · 2020 – 2023:** Customized and deployed Odoo, developed a legal-services platform, and built a restaurant table-management application with Flask, Angular, and Ionic. Replaced WebSockets with Server-Sent Events to reduce resource use on iPads.
-- **Front-End Developer, Smart Fingers · 2019 – 2020:** Built responsive Angular interfaces and cross-platform mobile applications with Ionic.
+## Earlier experience
 
-## Current focus
+<details>
+<summary><strong>Java, full-stack, and frontend roles · 2019–2024</strong></summary>
 
-- Delivering and operating dependable business applications.
-- Strengthening software architecture and system-design fundamentals.
-- Applying AI-assisted workflows to requirements, planning, and implementation.
+- **Freelance Java Developer · 2023–2024:** Spring Boot marketplace APIs, Redis caching, and a mini ERP with Angular and PostgreSQL.
+- **Al-Safy Group · 2020–2023:** Odoo customization, a Java legal-services platform, and a Flask / Angular / Ionic restaurant application. Used Server-Sent Events to reduce resource use on iPads.
+- **Smart Fingers · 2019–2020:** Responsive Angular interfaces and Ionic mobile applications.
 
-## Background
+</details>
 
-**Bachelor of Accounting · Beni Suef University, Egypt**
+---
 
-**Languages:** Arabic — native · English — conversational
+<p align="center">Interested in discussing a backend, full-stack, or business-systems role?<br>
+<a href="mailto:devahmedsallam@gmail.com">Get in touch</a> · <a href="https://www.linkedin.com/in/ahmed-sallam-nassar-awwad/">Connect on LinkedIn</a></p>
